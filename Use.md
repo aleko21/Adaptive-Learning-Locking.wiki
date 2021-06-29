@@ -62,6 +62,7 @@ This section allows you to assign one or more tags to each existing resource and
 
 ### tagQuestions
 This section allows you to create a connection between each question in the question repository and one or more available resources and delete an existing connection between a question and one or more resources. A tagQuestions is a set composed by the text of the question, one or more correct answer, one or more wrong answer, one or more reference to an asset and a rate.
+In the following examples we consider that you have already created a set of questions. 
 
 #### Create a tagQuestion
 1. Select the question to which you want to associate one or more resources from the "Question" list in the "Add tagQuestion" section
