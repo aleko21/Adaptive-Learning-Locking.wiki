@@ -6,7 +6,7 @@ The plugin suite offers two important features:
 
 ## Adaptive
 
-This procedure allows you to associate one or more questions to one or more teaching modules.
+This procedure allows you (role: teacher or above) to associate one or more questions to one or more teaching modules.
 1. Log in as an administrator in your Moodle installation
 2. Click on "Site administration > Plugin > Local plugin > Adaptive"
 3. You will be redirected to the Adaptive plugin home page
@@ -20,9 +20,9 @@ Each of these sections will be described below.
 
 ### Tags Manager
 
-This section allows you to create, modify or delete a tag.
+This section allows you to create, modify or delete a tag. A tag is a string representing the content of the Moodle's resource/activity.
 
-#### Create a tag
+#### Create a tag  
 1. Enter the name of the new tag in the "Name" field
 2. Enter a description for the new tag in the "Description" field
 3. Click "Add"
@@ -44,7 +44,7 @@ This section allows you to create, modify or delete a tag.
 4. Click on "Back"
 
 ### Assets
-This section allows you to assign one or more tags to each existing resource and delete an existing connection between a resource and one or more tags.
+This section allows you to assign one or more tags to each existing resource and delete an existing connection between a resource and one or more tags. An Asset is a Moodle’s resource or activity with one or more tags.
 
 #### Create an asset
 1. Select the resource to be associated with a tag from the "Resources" list in the "Add Asset" section
@@ -61,7 +61,7 @@ This section allows you to assign one or more tags to each existing resource and
 5. Click on "Back"
 
 ### tagQuestions
-This section allows you to create a connection between each question in the question repository and one or more available resources and delete an existing connection between a question and one or more resources.
+This section allows you to create a connection between each question in the question repository and one or more available resources and delete an existing connection between a question and one or more resources. A tagQuestions is a set composed by the text of the question, one or more correct answer, one or more wrong answer, one or more reference to an asset and a rate.
 
 #### Create a tagQuestion
 1. Select the question to which you want to associate one or more resources from the "Question" list in the "Add tagQuestion" section
