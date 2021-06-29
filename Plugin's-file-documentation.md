@@ -14,7 +14,7 @@ The “adaptive” plugin deals with the creation, editing and deletion of tags,
 * 'accessDB.php', centralize the access to the database for all files (except for the different file ‘popola***.php’ files that interface directly with the database)
 
 ## Ad
-The "ad" plugin manages the availability or non-availability of Moodle’s Resources. It implements the core algorithm that makes the recomendation.
+The "ad" plugin manages the availability or non-availability of Moodle’s Resources. It implements the core algorithm that makes the recommendation.
 This part of the whole plugin was created complete with all the necessary files according to the official Moodle’s specifications, in particular:
 
 * 'version.php' manages the version and dependencies of the current plugin; Indeed the 'ad' plugin can not be installed if the ‘adaptive’ plugin is not already installed in the system;
