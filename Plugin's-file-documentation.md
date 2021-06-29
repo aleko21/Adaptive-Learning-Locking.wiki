@@ -4,9 +4,9 @@
 * ‘local_adaptive.php’ under 'en' (and 'it') folder, contain the strings used in the plugin’s interface;
 * 'version.php' is delegated to the plugin version control and to the state of development (BETA);
 * 'settings.php' creates the settings page for the local plugin and adds a shortcut to the adaptive plugin homepage under ‘local plugins’ in Site administration;
-*'index.php' contains the code for creating the home page of the plugin: The page contains buttons for “Tags Manager”, “Assets” and “tagQuestions” which refer respectively to the files 'Tags_Manager.php', 'Assets.php' and 'Tag_Questions.php' described below:
+* 'index.php' contains the code for creating the home page of the plugin: The page contains buttons for “Tags Manager”, “Assets” and “tagQuestions” which refer respectively to the files 'Tags_Manager.php', 'Assets.php' and 'Tag_Questions.php' described below:
 
-*'Tags Manager.php' bring the user to a page for create, edit and delete of one or more tags (see tags meaning in future development section);
+* 'Tags Manager.php' bring the user to a page for create, edit and delete of one or more tags (see tags meaning in future development section);
 * 'Assets.php ' give the possibility to the user to assign or delete one or more tags to a Moodle’s Resource 
 * 'Tag_Question.php' allows user to connect an application to one or more related Moodle’s or to remove an existing link:
 * 'popola***. php' , in conjunction with the file 'functionsFile.js' are used to dynamically populate select in differents pages by taking the data from the database:
