@@ -1,23 +1,35 @@
 ## Requirements 
 
-Per utilizzare questa funzionalità è necessario effettuare il login sul sito nel quale si vuole inserire il plugin Adaptive con un account avente privilegi amministrativi.
-Successivamente per la corretta installazione del plugin sarà necessario eseguire i passaggi seguenti:
-1.	Nella sezione “Amministrazione” cliccare su “Amministrazione del sito” (figura 1)
- 
-Figura 1
-2.	Nella lista apertasi, cliccare sulla voce “Plugin” e successivamente su “Installa plugin” (Figura 2). 
+A working Moodle 2.x installation 
 
- 
-Figura 2
+## Installation 
 
-3.	Si verrà reindirizzati alla pagina per l’installazione del plugin. 
-4.	In questa pagina è necessario selezionare Plugin locale come “Tipo Plugin”
+###Adaptive
+1. Log in as an administrator in your Moodle installation. 
+2. Click on "Site administration"
+3. Click on "Plugin" and "Install plugin"
+4. You will be redirected in the plugin installation section 
+5. In this section you have to select "local plugin" as "Plugin Type". 
 
 ATTENZIONE: Se in questa fase si riceve un errore (Figura 3), è necessario tornare alla home del sito e seguire la seconda procedura descritta successivamente a questa.
  
 Figura 3
 
-5.	Dopo aver selezionato il corretto “Tipo plugin” è necessario trascinare il file “adaptive.zip” all’interno della finestra web (dove indicato)
-6.	Accettare le condizioni d’uso
-7.	Cliccare sul tasto “Installa plugin”
-8.	Ripetere i passaggi da 4 a 7 per il file “ad.zip” selezionando al passaggio 4 il “Tipo plugin” Condizioni per l’accesso
+6. Drag “adaptive.zip” into the upload section
+7. Accept the terms of use 
+8. Click on "Install plugin"
+
+###AD
+1. Log in as an administrator in your Moodle installation. 
+2. Click on "Site administration"
+3. Click on "Plugin" and "Install plugin"
+4. You will be redirected in the plugin installation section 
+5. In this section you have to select "availability" as "Plugin Type". 
+
+ATTENZIONE: Se in questa fase si riceve un errore (Figura 3), è necessario tornare alla home del sito e seguire la seconda procedura descritta successivamente a questa.
+ 
+Figura 3
+
+6. Drag “ad.zip” into the upload section
+7. Accept the terms of use 
+8. Click on "Install plugin"
