@@ -1,4 +1,4 @@
-##AD
+## Aaptive
 * 'access.php' into the ‘db’ folder is the file in which the capabilities (or permissions) used by the plugin are declared;
 * 'install.php' and 'install.xml' (automatically created by using Moodle’s XMLDeditor) are used to create new necessary tables in Moodle’s database;
 * ‘local_adaptive.php’ under 'en' (and 'it') folder, contain the strings used in the plugin’s interface;
@@ -18,6 +18,7 @@ o	tagQuestion
 
 * 'accessDB.php', centralize the access to the database for all files (except for the different file ‘popola***.php’ files that interface directly with the database)
 
+## Ad
 The "ad" plugin manages the availability or non-availability of Moodle’s Resources. It implements the core algorithm described.
 
 This part of the whole plugin was created complete with all the necessary files according to the official Moodle’s specifications, in particular:
