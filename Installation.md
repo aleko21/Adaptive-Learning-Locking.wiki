@@ -5,8 +5,11 @@
 ## Installation 
 
 This plugin is composed by two main part: 
-* Adaptive... 
-* Ad .... 
+
+* Adaptive is a local plugin that allows teachers to manage assets and tagQuestions 
+* Ad is a Moodle's availability condition plugin
+
+All the parts needs to be installed. 
 
 ### Adaptive
 1. Log in as an administrator in your Moodle installation. 
