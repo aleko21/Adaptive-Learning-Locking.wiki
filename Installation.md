@@ -4,7 +4,7 @@ A working Moodle 2.x installation
 
 ## Installation 
 
-###Adaptive
+### Adaptive
 1. Log in as an administrator in your Moodle installation. 
 2. Click on "Site administration"
 3. Click on "Plugin" and "Install plugin"
@@ -19,7 +19,7 @@ Figura 3
 7. Accept the terms of use 
 8. Click on "Install plugin"
 
-###AD
+### AD
 1. Log in as an administrator in your Moodle installation. 
 2. Click on "Site administration"
 3. Click on "Plugin" and "Install plugin"
