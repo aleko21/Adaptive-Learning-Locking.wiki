@@ -6,7 +6,7 @@ The plugin suite offers two important features:
 
 ## Adaptive
 
-This procedure allows you (role: teacher or above) to associate one or more questions to one or more teaching modules.
+This procedure allows you to associate one or more questions to one or more teaching modules.
 1. Log in as an administrator in your Moodle installation
 2. Click on "Site administration > Plugin > Local plugin > Adaptive"
 3. You will be redirected to the Adaptive plugin home page
