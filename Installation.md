@@ -15,9 +15,9 @@ All the parts needs to be installed.
 1. Log in as an administrator in your Moodle installation. 
 2. Click on "Site administration"
 3. Click on "Plugin" and "Install plugin"
-4. You will be redirected in the plugin installation section. In this section you have to select "local plugin" as "Plugin Type". 
+4. You will be redirected in the plugin installation section; in this section you have to select "local plugin" as "Plugin Type" 
 
-It is possible to get an error aboutthe write permissions of the plugins folder. In this case, set the folder with the correct write permissions
+It is possible to get an error about the write permissions of the plugins folder. In this case, set the folder with the correct write permissions.
 
 5. Drag “adaptive.zip” into the upload section
 6. Accept the terms of use 
@@ -28,11 +28,11 @@ It is possible to get an error aboutthe write permissions of the plugins folder.
 1. Log in as an administrator in your Moodle installation. 
 2. Click on "Site administration"
 3. Click on "Plugin" and "Install plugin"
-4. You will be redirected in the plugin installation section. In this section you have to select "availability" as "Plugin Type". 
+4. You will be redirected in the plugin installation section. In this section you have to select "availability" as "Plugin Type"
 
-It is possible to get an error aboutthe write permissions of the plugins folder. In this case, set the folder with the correct write permissions
+It is possible to get an error about the write permissions of the plugins folder. In this case, set the folder with the correct write permissions.
 
 5. Drag “ad.zip” into the upload section
 6. Accept the terms of use 
 7. Click on "Install plugin"
-8. Follow the instruction and finish the installation process.
+8. Follow the instruction and finish the installation process
