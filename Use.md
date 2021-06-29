@@ -80,25 +80,22 @@ In the following examples we consider that you have already created a set of que
 
 ## AD
 
-2.2  Funzionalità plugin “ad”
+This plugin allows you to set the "adaptive" condition as an "access condition". This can be set when creating or modify a resource in your course. For both of the procedures described below, it is necessary to log into the site with an administration account.
 
-Questo plugin permette di settare come “condizione per l’accesso” la condizione “adaptive”.
-Questa può essere impostata al momento della creazione di una risorsa o successivamente modificandone una.
-Per entrambe le procedure descritte qui di seguito è necessario effettuare il login nel sito con un account con privilegi amministrativi.
+### Adaptive policy setting when creating a resource
 
-Impostazione del criterio adaptive al momento della creazione di una risorsa
-1.	Cliccare su “Aggiungi criterio” nella sezione “Condizioni per l’accesso”
-2.	Selezionare “Adaptive”
-3.	Dal menù a tendina selezionare “Adaptive Restriction”
-4.	Selezionare poi “Salva e torna al corso” o “Salva e visualizza”
+1. Click on "Add restriction" in the "Restrict access" section of the resource creation page
+2. Select "Adaptive" 
+3. Select "Adaptive Restriction" from the drop-down menu
+4. Select "Save and return to course" or "Save and display"
 
-Impostazione del criterio adaptive 
-1.	Cliccare sul corso desiderato
-2.	Cliccare su “Abilita Modifica”
-3.	Scegliere la risorsa per la quale inserire il criterio “adaptive” come criterio di accesso e cliccare su “modifica”
-4.	Cliccare su “Impostazioni”
-5.	Cliccare su “Aggiungi criterio” nella sezione “Condizioni per l’accesso”
-6.	Selezionare “Adaptive”
-7.	Dal menù a tendina selezionare “Adaptive Restriction”
-8.	Selezionare poi “Salva e torna al corso” o “Salva e visualizza”
+### Adaptive policy setting with existing resource
 
+1. Click on the desired course
+2. Click on "Turn Editing on"
+3. Choose the resource that you want to set with the "adaptive restriction" and click "modify" in the editing menu
+4. Click on "Settings"
+5. Click on "Add restriction" in the "Restrict access" section
+6. Select "Adaptive"
+7. From the drop-down menu select "Adaptive Restriction"
+8. Then select "Save and return to course" or "Save and display"
