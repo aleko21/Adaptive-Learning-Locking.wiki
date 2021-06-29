@@ -1,4 +1,6 @@
 ## Adaptive
+The “adaptive” plugin deals with the creation, editing and deletion of tags, the creation and deletion of logical links between tags and Moodle’s Resources and the creation and deletion of links between individual questions and their related Moodle’s Resources.
+
 * 'access.php' into the ‘db’ folder is the file in which the capabilities (or permissions) used by the plugin are declared;
 * 'install.php' and 'install.xml' (automatically created by using Moodle’s XMLDeditor) are used to create new necessary tables in Moodle’s database;
 * ‘local_adaptive.php’ under 'en' (and 'it') folder, contain the strings used in the plugin’s interface;
@@ -13,7 +15,6 @@
 
 ## Ad
 The "ad" plugin manages the availability or non-availability of Moodle’s Resources. It implements the core algorithm that makes the recomendation.
-
 This part of the whole plugin was created complete with all the necessary files according to the official Moodle’s specifications, in particular:
 
 * 'version.php' manages the version and dependencies of the current plugin; Indeed the 'ad' plugin can not be installed if the ‘adaptive’ plugin is not already installed in the system;
