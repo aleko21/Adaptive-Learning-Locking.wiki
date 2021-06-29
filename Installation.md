@@ -1,8 +1,12 @@
 ## Requirements 
 
-A working Moodle 2.x installation 
+* A working Moodle 2.x installation 
 
 ## Installation 
+
+This plugin is composed by two main part: 
+* Adaptive... 
+* Ad .... 
 
 ### Adaptive
 1. Log in as an administrator in your Moodle installation. 
