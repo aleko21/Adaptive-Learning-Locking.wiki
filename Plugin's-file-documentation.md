@@ -1,4 +1,4 @@
-## Aaptive
+## Adaptive
 * 'access.php' into the ‘db’ folder is the file in which the capabilities (or permissions) used by the plugin are declared;
 * 'install.php' and 'install.xml' (automatically created by using Moodle’s XMLDeditor) are used to create new necessary tables in Moodle’s database;
 * ‘local_adaptive.php’ under 'en' (and 'it') folder, contain the strings used in the plugin’s interface;
