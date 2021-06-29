@@ -82,14 +82,14 @@ In the following examples we consider that you have already created a set of que
 
 This plugin allows you to set the "adaptive" condition as an "access condition". This can be set when creating or modify a resource in your course. For both of the procedures described below, it is necessary to log into the site with an administration account.
 
-### Adaptive policy setting when creating a resource
+#### Adaptive policy setting when creating a resource
 
 1. Click on "Add restriction" in the "Restrict access" section of the resource creation page
 2. Select "Adaptive" 
 3. Select "Adaptive Restriction" from the drop-down menu
 4. Select "Save and return to course" or "Save and display"
 
-### Adaptive policy setting with existing resource
+#### Adaptive policy setting with existing resource
 
 1. Click on the desired course
 2. Click on "Turn Editing on"
