@@ -1,3 +1,5 @@
+## Requirements 
+
 Per utilizzare questa funzionalità è necessario effettuare il login sul sito nel quale si vuole inserire il plugin Adaptive con un account avente privilegi amministrativi.
 Successivamente per la corretta installazione del plugin sarà necessario eseguire i passaggi seguenti:
 1.	Nella sezione “Amministrazione” cliccare su “Amministrazione del sito” (figura 1)
