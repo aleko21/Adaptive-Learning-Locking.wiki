@@ -1,84 +1,83 @@
-La suite di plugin installata offre due importanti funzionalità:
-•	connessione logica tra domande e moduli di insegnamento (adaptive)
-•	restrizione d’accesso ai moduli in base ai risultati ottenuti da un test di ingresso (ad)
+## Description
 
-2.1  Funzionalità plugin “adaptive”
+The plugin suite offers two important features:
+* Logical connection between questions and teaching modules (adaptive)
+* Access restriction to the modules based on the results obtained from a test input (ad)
 
-Questa procedura permetterà di associare una o più domande ad uno o più moduli di insegnamento.
-1.	Effettuare il login nel sito in cui sono stati precedentemente installati i due plugin “ad” e “adaptive” con un account dotato di privilegi amministrativi
-2.	Nella sezione “Amministrazione” cliccare su  “Amministrazione del sito >  Plugin >  Plugin locali > Adaptive”
-3.	Si verrà reindirizzati alla home page del plugin Adaptive (figura 7)
- 
-Figura 7:  Homepage Adaptive plugin
+## Adaptive
 
-Da qui sono accessibile tre sezioni:
-•	Tags Manager
-•	Assets
-•	tagQuestions
-Ognuna di queste sezioni verrà descritta di seguito.
+This procedure allows you to associate one or more questions to one or more teaching modules.
+1. Log in as an administrator in your Moodle installation
+2. Click on "Site administration > Plugin > Local plugin > Adaptive"
+3. You will be redirected to the Adaptive plugin home page
 
-2.1.1  Tags Manager
-Questa sezione permette di creare, modificare o eliminare un tag (figura 8).
- 
-Figura 8
+Three sections are accessible from here:
+* Tags Manager
+* Assets
+* tagQuestions
 
-Creazione Tag
-1.	Inserire il nome del nuovo tag nel campo “Nome”
-2.	Inserire una descrizione per il nuovo tag nel campo “Descrizione”
-3.	Cliccare su “Aggiungi”
-4.	Il sistema notificherà il corretto inserimento
-5.	Cliccare su “Back”
+Each of these sections will be described below.
 
-Modifica di un Tag
-1.	Selezionare dalla lista “Tags Esistenti” il tag che si vuole modificare
-2.	Inserire il nuovo nome del tag nel campo “Nuovo Nome”
-3.	Inserire la nuova descrizione del tag nel campo “Nuova Descrizione”
-4.	Cliccare su “Modifica”
-5.	Il sistema notificherà l’avvenuta modifica
-6.	Cliccare su “Back”
-Eliminazione di un Tag
-1.	Selezionare dalla lista “Tags Esistenti” il tag che si vuole eliminare
-2.	Cliccare su “Elimina”
-3.	Il sistema notificherà l’avvenuta eliminazione
-4.	Cliccare su “Back”
+### Tags Manager
 
-2.1.2  Assets
-Questa sezione permette di assegnare ad ogni risorsa esistente uno o più tag e di eliminare una relazione esistente tra una risorsa e uno o più tag (Figura 9).
- 
-Figura 9
+This section allows you to create, modify or delete a tag.
 
-Creazione Asset
-1.	Selezionare dalla lista “Resources” nella sezione “Aggiungi Asset” la risorsa alla quale associare un tag
-2.	Selezionare dalla lista “Tags Disponibili” nella sezione “Aggiungi Asset” il tag da associare alla risorsa selezionata
-3.	Cliccare su “Aggiungi”
-4.	Il sistema notificherà l’avvenuta creazione della relazione
-5.	Cliccare su “Back”
+#### Create a tag
+1. Enter the name of the new tag in the "Name" field
+2. Enter a description for the new tag in the "Description" field
+3. Click "Add"
+4. The system will notify you of successful entry
+5. Click on "Back"
 
-Eliminazione di un Asset
-1.	Selezionare dalla lista “Resources” nella sezione “Assets Esistenti” la risorsa della quale mostrare i tags associati
-2.	Selezionare dalla lista “Tags Collegati” nella sezione “Assets Esistenti” il tag per il quale eliminare l’associazione con la risorsa selezionata
-3.	Cliccare su “Elimina”
-4.	Il sistema notificherà l’avvenuta eliminazione della relazione
-5.	Cliccare su “Back”
+#### Modify a tag
+1. Select the tag you want to modify from the “Existing Tags” list
+2. Enter the new tag name in the "New Name" field
+3. Enter the new description of the tag in the "New Description" field
+4. Click "Edit"
+5. The system will notify the change
+6. Click on "Back"
 
-2.1.3  tagQuestions
-Questa sezione permette di creare una relazione tra ogni domanda presente nel repository delle domande e una o più risorse disponibili e di eliminare una relazione esistente tra una domanda e una o più risorse (Figura 10).
+#### Delete a tag
+1. Select the tag you want to delete from the “Existing Tags” list
+2. Click on "Delete"
+3. The system will notify the successful elimination
+4. Click on "Back"
 
- 
-Figura 10
+### Assets
+This section allows you to assign one or more tags to each existing resource and delete an existing connection between a resource and one or more tags.
 
-Creazione di una tagQuestion
-1.	Selezionare dalla lista “Domanda” nella sezione “aggiungi tagQuestion” la domanda alla quale si vuole associare una o più risorse
-2.	Selezionare dalla lista “Resources Disponibili” nella sezione “aggiungi tagQuestion” la risorsa che si vuole associare 
-3.	Cliccare su “Aggiungi”
-4.	Il sistema notificherà l’avvenuta creazione della relazione
-5.	Cliccare su “Back”
-Eliminazione di una tagQuestion
-1.	Selezionare dalla lista “Domanda” nella sezione “tagQuestions Esistenti” la domanda della quale visualizzare le risorse associate
-2.	Selezionare dalla lista “Resources Disponibili” nella sezione “tagQuestions Esistenti” la risorsa per la quale eliminare la relazione con la domanda selezionata
-3.	Cliccare su “Elimina”
-4.	Il sistema notificherà l’avvenuta creazione della relazione
-5.	Cliccare su “Back”
+#### Create an asset
+1. Select the resource to be associated with a tag from the "Resources" list in the "Add Asset" section
+2. Select the tag to be associated with the selected resource from the “Available Tags” list in the “Add Asset” section
+3. Click "Add"
+4. The system will notify the successful creation of the connection
+5. Click on "Back"
+
+#### Delete an asset
+1. Select the resource for which to display the associated tags from the "Resources" list in the "Existing Assets" section
+2. Select the tag for which to delete the association with the selected resource from the "Linked Tags" list in the "Existing Assets" section
+3. Click on "Delete"
+4. The system will notify the cancellation of the connection
+5. Click on "Back"
+
+### tagQuestions
+This section allows you to create a connection between each question in the question repository and one or more available resources and delete an existing connection between a question and one or more resources.
+
+#### Create a tagQuestion
+1. Select the question to which you want to associate one or more resources from the "Question" list in the "Add tagQuestion" section
+2. Select the resource you want to associate from the “Available Resources” list in the “Add tagQuestion” section
+3. Click "Add"
+4. The system will notify the successful creation of the connection
+5. Click on "Back"
+
+#### Delete a tagQuestion
+1. Select the question for which to view the associated resources from the "Question" list in the "Existing tagQuestions" section
+2. Select the resource for which to delete the connection with the selected question from the "Available Resources" list in the "Existing tagQuestions" section
+3. Click on "Delete"
+4. The system will notify the successful creation of the connection
+5. Click on "Back"
+
+## AD
 
 2.2  Funzionalità plugin “ad”
 
