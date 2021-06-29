@@ -6,8 +6,8 @@
 
 This plugin is composed by two main part: 
 
-* Adaptive is a local plugin that allows teachers to manage assets and tagQuestions 
-* Ad is a Moodle's availability condition plugin
+* Adaptive is a local plugin that allows teachers to manage assets and tagQuestions. It deals with the creation, editing and deletion of tags, the creation and deletion of logical links between tags and Moodle’s Resources and the creation and deletion of links between individual questions and their related Moodle’s Resources.
+* Ad is a Moodle's availability condition plugin. It manages the availability or non-availability of Moodle’s Resources. 
 
 All the parts needs to be installed. 
 
